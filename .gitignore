@@ -1,0 +1,12 @@
+.vercel
+.env*
+.DS_Store
+__pycache__/
+
+# เอกสารภายใน เก็บในเครื่องเท่านั้น เพราะ repo เป็นสาธารณะ
+/.claude/
+/research/
+/design/
+/product.md/
+/content/04-promotions.md
+/Image/banners/promotions-draft.png

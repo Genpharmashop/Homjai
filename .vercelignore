@@ -1,0 +1,18 @@
+# เผยแพร่เฉพาะหน้าเว็บ ไม่รวมเอกสารภายใน
+/research
+/content
+/data
+/tools
+/about.md
+/product.md
+/README.md
+/Image/banners
+/Image/brand
+/Image/categories
+/Image/events
+/Image/logo/*.png
+.DS_Store
+.env*
+.gitignore
+/.claude
+/design

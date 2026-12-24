@@ -1,0 +1,209 @@
+/* โทเคนสีและฟอนต์ของเว็บ HomJai (ชุดสีจากสกิล CI) */
+
+:root {
+  --brand-primary: #2F5D8A;
+  --brand-secondary: #5B6B7F;
+  --brand-accent: #3FB59C;
+  --brand-ink: #1B2733;
+  --brand-paper: #F6F8FA;
+  --brand-action: #2F5D8A;
+  --brand-on-action: #FFFFFF;
+  --brand-link: #2F5D8A;
+  --brand-on-primary: #F6F8FA;
+  --brand-on-secondary: #F6F8FA;
+  --brand-on-accent: #0D1B2A;
+  --brand-muted: #687079;
+  --brand-line: #D7DBDE;
+  --brand-surface: #FFFFFF;
+  --brand-tint: #F0F4F7;
+  --brand-badge-bg: #DEE5EC;
+  --brand-badge-text: #2F5D8A;
+  --brand-table-head-bg: #5B6B7F;
+  --brand-table-head-text: #F6F8FA;
+
+  --brand-primary-50: #F0F4F7;
+  --brand-primary-100: #DEE5EC;
+  --brand-primary-200: #B8C8D7;
+  --brand-primary-300: #8FA8C0;
+  --brand-primary-400: #6184A6;
+  --brand-primary-500: #2F5D8A;
+  --brand-primary-600: #295178;
+  --brand-primary-700: #224363;
+  --brand-primary-800: #1A344D;
+  --brand-primary-900: #14283B;
+  --brand-primary-950: #0E1C29;
+  --brand-secondary-50: #F4F5F6;
+  --brand-secondary-100: #E5E7EB;
+  --brand-secondary-200: #C7CDD3;
+  --brand-secondary-300: #A6AFBA;
+  --brand-secondary-400: #828F9E;
+  --brand-secondary-500: #5B6B7F;
+  --brand-secondary-600: #4F5D6E;
+  --brand-secondary-700: #424D5B;
+  --brand-secondary-800: #333C47;
+  --brand-secondary-900: #272E37;
+  --brand-secondary-950: #1B2026;
+  --brand-accent-50: #F2FAF8;
+  --brand-accent-100: #E0F3EF;
+  --brand-accent-200: #BEE6DD;
+  --brand-accent-300: #97D7CA;
+  --brand-accent-400: #6DC7B4;
+  --brand-accent-500: #3FB59C;
+  --brand-accent-600: #379D88;
+  --brand-accent-700: #2D8270;
+  --brand-accent-800: #236557;
+  --brand-accent-900: #1B4E43;
+  --brand-accent-950: #13362F;
+
+  --brand-success: #15803D;
+  --brand-warning: #B45309;
+  --brand-error: #B91C1C;
+  --brand-info: #1D4ED8;
+  --ui-success-bg: #D7E7E0;
+  --ui-success-text: #126F35;
+  --ui-warning-bg: #EDE1D8;
+  --ui-warning-text: #9D4808;
+  --ui-error-bg: #EDD9DB;
+  --ui-error-text: #B91C1C;
+  --ui-info-bg: #D8E0F5;
+  --ui-info-text: #1D4ED8;
+  --brand-chart-1: #2F5D8A;
+  --brand-chart-2: #379D88;
+  --brand-chart-3: #7C92A7;
+  --brand-chart-4: #236557;
+  --brand-chart-5: #919046;
+  --brand-chart-6: #4C3267;
+
+  --brand-font-heading: "Nunito Sans", Inter, Roboto, "Noto Sans Thai", Sarabun, "IBM Plex Sans Thai", sans-serif;
+  --brand-font-body: "Nunito Sans", Inter, Roboto, "Noto Sans Thai", Sarabun, "IBM Plex Sans Thai", sans-serif;
+  --brand-font-mono: "JetBrains Mono", Consolas, "Noto Sans Thai", "Sarabun", "IBM Plex Sans Thai", monospace;
+  --brand-size-display: 37.5px;
+  --brand-size-h1: 31px;
+  --brand-size-h2: 26px;
+  --brand-size-h3: 21.5px;
+  --brand-size-body: 18px;
+  --brand-size-small: 15px;
+  --brand-size-caption: 12.5px;
+  --brand-weight-heading: 700;
+  --brand-weight-body: 400;
+  --brand-leading-heading: 1.2;
+  --brand-leading-body: 1.6;
+  --brand-heading-case: none;
+  --brand-heading-tracking: normal;
+
+  --brand-radius: 16px;
+  --brand-radius-btn: 12px;
+  --brand-shadow: 0 1px 2px rgba(27,39,51,0.06), 0 4px 14px rgba(27,39,51,0.08);
+  --brand-gap: 16px;
+  --brand-gradient: linear-gradient(135deg, #2F5D8A 0%, #6184A6 100%);
+
+  --ui-bg: #F6F8FA;
+  --ui-surface: #FFFFFF;
+  --ui-text: #1B2733;
+  --ui-muted: #687079;
+  --ui-line: #D7DBDE;
+  --ui-link: #2F5D8A;
+  --ui-action: #2F5D8A;
+  --ui-on-action: #FFFFFF;
+  --ui-action-hover: #295178;
+  --ui-stripe: #F0F4F7;
+}
+
+[data-theme="dark"] {
+  --ui-bg: #1B2733;
+  --ui-surface: #2A3641;
+  --ui-text: #F6F8FA;
+  --ui-muted: #B0B5BA;
+  --ui-line: #3E4853;
+  --ui-link: #8DA6BF;
+  --ui-action: #6184A6;
+  --ui-on-action: #0D1B2A;
+  --ui-action-hover: #6184A6;
+  --ui-stripe: #1B2733;
+  --ui-success-bg: #2A3641;
+  --ui-success-text: #81BA96;
+  --ui-warning-bg: #2A3641;
+  --ui-warning-text: #D7A27A;
+  --ui-error-bg: #2A3641;
+  --ui-error-text: #E7B2B2;
+  --ui-info-bg: #2A3641;
+  --ui-info-text: #859FEA;
+  --brand-chart-1: #6184A6;
+  --brand-chart-2: #3FB59C;
+  --brand-chart-3: #8FA8C0;
+  --brand-chart-4: #588A7F;
+  --brand-chart-5: #919046;
+  --brand-chart-6: #9E90AD;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--ui-bg);
+  color: var(--ui-text);
+  font-family: var(--brand-font-body);
+  font-size: var(--brand-size-body);
+  font-weight: var(--brand-weight-body);
+  line-height: var(--brand-leading-body);
+}
+h1, h2, h3 {
+  font-family: var(--brand-font-heading);
+  font-weight: var(--brand-weight-heading);
+  line-height: var(--brand-leading-heading);
+  text-transform: var(--brand-heading-case);
+  letter-spacing: var(--brand-heading-tracking);
+  margin: 0 0 .5em;
+}
+/* ภาษาไทยไม่มีตัวพิมพ์ใหญ่และไม่เว้นระยะตัวอักษร */
+h1:lang(th), h2:lang(th), h3:lang(th) { letter-spacing: normal; }
+h1 { font-size: var(--brand-size-h1); }
+h2 { font-size: var(--brand-size-h2); }
+h3 { font-size: var(--brand-size-h3); }
+small, .text-small { font-size: var(--brand-size-small); }
+.text-muted { color: var(--ui-muted); }
+a { color: var(--ui-link); text-underline-offset: .15em; }
+:focus-visible { outline: 2px solid var(--ui-link); outline-offset: 2px; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  min-height: 44px; padding: .6em 1.4em;
+  border: 2px solid transparent; border-radius: var(--brand-radius-btn);
+  font: inherit; font-weight: var(--brand-weight-heading); text-decoration: none; cursor: pointer;
+}
+.btn-primary { background: var(--ui-action); color: var(--ui-on-action); }
+.btn-primary:hover { background: var(--ui-action-hover); text-decoration: underline; }
+.btn-secondary { background: var(--brand-secondary); color: var(--brand-on-secondary); }
+.btn-accent { background: var(--brand-accent); color: var(--brand-on-accent); }
+.btn-ghost { background: transparent; color: var(--ui-link); border-color: currentColor; }
+
+.card {
+  background: var(--ui-surface);
+  border: 1px solid var(--ui-line);
+  border-radius: var(--brand-radius);
+  box-shadow: var(--brand-shadow);
+  padding: calc(var(--brand-gap) * 1.5);
+}
+
+.badge {
+  display: inline-block; padding: .2em .7em;
+  border-radius: var(--brand-radius-btn);
+  font-size: var(--brand-size-small); font-weight: var(--brand-weight-heading);
+  background: var(--brand-badge-bg); color: var(--brand-badge-text);
+}
+.badge-success { background: var(--ui-success-bg); color: var(--ui-success-text); }
+.badge-warning { background: var(--ui-warning-bg); color: var(--ui-warning-text); }
+.badge-error { background: var(--ui-error-bg); color: var(--ui-error-text); }
+.badge-info { background: var(--ui-info-bg); color: var(--ui-info-text); }
+[data-theme="dark"] .badge:not(.badge-success, .badge-warning, .badge-error, .badge-info) { background: var(--ui-line); color: var(--ui-text); }
+
+table.brand-table { width: 100%; border-collapse: collapse; background: var(--ui-surface); }
+table.brand-table th { background: var(--brand-table-head-bg); color: var(--brand-table-head-text); font-weight: 700; text-align: left; padding: .6em .8em; }
+table.brand-table td { padding: .6em .8em; border-bottom: 1px solid var(--ui-line); }
+table.brand-table tbody tr:nth-child(even) { background: var(--ui-stripe); }
+
+.kpi-label { margin: 0; font-size: var(--brand-size-small); color: var(--ui-muted); }
+.kpi-value { margin: .2em 0; font-family: var(--brand-font-heading); font-size: var(--brand-size-h1); font-weight: var(--brand-weight-heading); line-height: 1.1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
