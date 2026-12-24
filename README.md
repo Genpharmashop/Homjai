@@ -18,7 +18,7 @@
 
 ## เว็บที่เผยแพร่
 
-<https://homjai.vercel.app> (Vercel, ทีม Genpharma) อัปเดตด้วย `npx vercel deploy --prod` หลังรัน `python3 tools/build.py`
+<https://homjai.vercel.app> (Vercel, ทีม Genpharma) อัปเดตเองทุกครั้งที่ push ขึ้น branch `main` ให้รัน `python3 tools/build.py` ก่อน commit เสมอ
 
 สีและฟอนต์แก้ที่ `assets/brand.css`
 
